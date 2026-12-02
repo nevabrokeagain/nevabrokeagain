@@ -1,5 +1,8 @@
 ## My page or something
 I am a pro level larper lowk
+I use arch btw
+
+
 ![My Skills](https://skillicons.dev/icons?i=arch,debian,python,photoshop&theme=dark)
 
 <!--
