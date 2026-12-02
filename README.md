@@ -5,6 +5,9 @@ I am a pro level larper lowk
 I use arch btw
 
 
+my dotfiles and a little resume:
+https://skffk.pages.dev/
+
 ![My Skills](https://skillicons.dev/icons?i=arch,debian,python,photoshop&theme=dark)
 
 <!--
