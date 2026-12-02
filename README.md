@@ -1,5 +1,6 @@
 ## My page or something
 I am a pro level larper lowk
+![My Skills](https://skillicons.dev/icons?i=arch,debian,figma&theme=light)
 
 <!--
 **nevabrokeagain/nevabrokeagain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
